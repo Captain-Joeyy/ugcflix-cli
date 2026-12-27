@@ -20,7 +20,7 @@
   "homepage": "https://ugcflix.com/developers",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Captain-Joeyy/ugcflix-cli.git"
+    "url": "git+https://github.com/Captain-Joeyy/ugcflix-cli.git"
   },
   "bugs": {
     "url": "https://ugcflix.com/contact"
