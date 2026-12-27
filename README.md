@@ -1,7 +1,12 @@
 # ugcflix
 
+[![npm version](https://img.shields.io/npm/v/ugcflix)](https://www.npmjs.com/package/ugcflix)
+[![license](https://img.shields.io/npm/l/ugcflix)](./LICENSE)
+
 Official JavaScript SDK, CLI, and stdio Model Context Protocol (MCP) server for [UGCFlix](https://ugcflix.com/) — turn Shopify, Amazon, and DTC product URLs into paced AI UGC video ads across 9 video engines.
 
+- **npm Package**: https://www.npmjs.com/package/ugcflix
+- **GitHub Repository**: https://github.com/Captain-Joeyy/ugcflix-cli
 - **Studio**: https://ugcflix.com/
 - **Developer Docs**: https://ugcflix.com/developers
 - **OpenAPI 3.1 Spec**: https://ugcflix.com/api/ugc/openapi.json
