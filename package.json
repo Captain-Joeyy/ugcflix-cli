@@ -1,0 +1,52 @@
+{
+  "name": "ugcflix",
+  "version": "0.1.0",
+  "description": "Official JavaScript SDK, CLI, and stdio MCP server for UGCFlix — parse product URLs, draft paced AI UGC video ad scripts, and launch UGCFlix Studio.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./mcp": "./src/mcp.js"
+  },
+  "bin": {
+    "ugcflix": "bin/cli.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "homepage": "https://ugcflix.com/developers",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Captain-Joeyy/ugcflix-cli.git"
+  },
+  "bugs": {
+    "url": "https://ugcflix.com/contact"
+  },
+  "keywords": [
+    "ugcflix",
+    "ugc",
+    "ai-ugc",
+    "video-ads",
+    "tiktok-ads",
+    "ecommerce",
+    "shopify",
+    "api",
+    "sdk",
+    "cli",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node bin/cli.js",
+    "mcp": "node bin/cli.js mcp",
+    "test": "node --test test/cli.test.js"
+  }
+}
