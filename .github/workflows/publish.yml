@@ -17,14 +17,14 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Setup Node.js 22
+      - name: Setup Node.js 24 (npm 11.5+ for OIDC Trusted Publishing)
         uses: actions/setup-node@v4
         with:
-          node-version: '22'
-          registry-url: 'https://registry.npmjs.org'
+          node-version: '24'
 
       - name: Verify package tests and tarball
         run: |
+          npm --version
           npm test
           npm pack --dry-run
 
