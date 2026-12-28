@@ -1,6 +1,6 @@
 {
   "name": "ugcflix",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Official JavaScript SDK, CLI, and stdio MCP server for UGCFlix — parse product URLs, draft paced AI UGC video ad scripts, and launch UGCFlix Studio.",
   "type": "module",
   "main": "src/index.js",
